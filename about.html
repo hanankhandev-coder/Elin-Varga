@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About, Elin Varga</title>
+<meta name="description" content="About photographer Elin Varga, and how to get in touch.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try { document.documentElement.dataset.theme = localStorage.mode || "dark" } catch {}
+addEventListener("pagereveal", e => { e.viewTransition?.ready.catch(() => {}); e.viewTransition?.finished.catch(() => {}); });</script>
+<style>@view-transition { navigation: auto; }</style>
+<link rel="preload" href="fonts/miedinger-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="about">
+<header class="bar cols wings">
+  <a href="index.html#showcase">Elin Varga</a>
+  <nav class="bar_views" aria-label="Work">
+    <a href="index.html#showcase" data-view-link="showcase">Showcase</a>
+    <a href="index.html#index" data-view-link="index">Index</a>
+    <a href="index.html#slider" data-view-link="slider">Slider</a>
+  </nav>
+  <nav class="bar_more" aria-label="Site">
+    <a href="about.html" aria-current="page">About</a>
+    <a href="contact.html">Contact</a>
+    <button class="theme" type="button" aria-label="Switch between dark and light"><span class="theme_light">Light</span><span class="theme_dark">Dark</span></button>
+  </nav>
+</header>
+
+<main>
+  <h1 class="sr">About Elin Varga</h1>
+  <section class="cols about_top">
+    <img class="about_photo" alt="">
+    <p class="large">Elin Varga photographs people, places and rooms with the same amount of patience. Mostly in daylight, mostly on film, sometimes with a very small flash.</p>
+    <p class="about_note">Elin started out assisting in a portrait studio in Malmö, and learned that most good pictures happen while the lights are still being moved.</p>
+    <p class="about_note">Today the work is split between commissions and long personal projects. The team is small: one photographer, one assistant and whoever carries the ladder.</p>
+  </section>
+
+  <section class="cols block">
+    <h2>Services</h2>
+    <ul class="rows"><li>Portrait</li><li>Editorial</li><li>Architecture and interiors</li><li>Travel and landscape</li><li>Product and still life</li></ul>
+  </section>
+
+  <section class="cols block">
+    <h2>Experience</h2>
+    <ul class="rows">
+      <li><span>Independent photographer</span><span>Lisbon, Malmö</span><span>2019 – Now</span></li>
+      <li><span>Staff photographer</span><span>Lisbon</span><span>2016 – 2019</span></li>
+      <li><span>Studio assistant</span><span>Malmö</span><span>2013 – 2016</span></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <a class="large" href="mailto:hello@example.com">hello@example.com</a>
+  <div class="cols foot_cols">
+    <p>Lisbon, Malmö</p>
+    <ul><li><a href="index.html#showcase">Showcase</a></li><li><a href="index.html#index">Index</a></li><li><a href="index.html#slider">Slider</a></li></ul>
+    <ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <ul><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li><li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+  </div>
+  <nav class="foot_trail" aria-label="Projects"></nav>
+  <div class="foot_end"><span>© 2026 Elin Varga</span><a href="#top">Back to top</a></div>
+</footer>
+
+<script src="lenis.min.js" blocking="render"></script>
+<script src="projects.js" blocking="render"></script>
+<script src="script.js" blocking="render"></script>
+</body>
+</html>

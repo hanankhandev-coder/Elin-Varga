@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact, Elin Varga</title>
+<meta name="description" content="Get in touch with photographer Elin Varga.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try { document.documentElement.dataset.theme = localStorage.mode || "dark" } catch {}
+addEventListener("pagereveal", e => { e.viewTransition?.ready.catch(() => {}); e.viewTransition?.finished.catch(() => {}); });</script>
+<style>@view-transition { navigation: auto; }</style>
+<link rel="preload" href="fonts/miedinger-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="contact">
+<header class="bar cols wings">
+  <a href="index.html#showcase">Elin Varga</a>
+  <nav class="bar_views" aria-label="Work">
+    <a href="index.html#showcase" data-view-link="showcase">Showcase</a>
+    <a href="index.html#index" data-view-link="index">Index</a>
+    <a href="index.html#slider" data-view-link="slider">Slider</a>
+  </nav>
+  <nav class="bar_more" aria-label="Site">
+    <a href="about.html">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+    <button class="theme" type="button" aria-label="Switch between dark and light"><span class="theme_light">Light</span><span class="theme_dark">Dark</span></button>
+  </nav>
+</header>
+
+<main>
+  <div class="talk">
+    <h1 class="large">Tell me about your project and I will get back to you within two days</h1>
+    <form class="form">
+      <input name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
+      <input name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
+      <textarea name="message" rows="5" placeholder="Message" aria-label="Message" required></textarea>
+      <button>Send message <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 8h13M8.5 2.5 14 8l-5.5 5.5"/></svg></button>
+      <p class="form_note" role="status"></p>
+    </form>
+    <img class="contact_photo" alt="">
+  </div>
+</main>
+
+<footer class="foot">
+  <a class="large" href="mailto:hello@example.com">hello@example.com</a>
+  <div class="cols foot_cols">
+    <p>Lisbon, Malmö</p>
+    <ul><li><a href="index.html#showcase">Showcase</a></li><li><a href="index.html#index">Index</a></li><li><a href="index.html#slider">Slider</a></li></ul>
+    <ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <ul><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li><li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+  </div>
+  <nav class="foot_trail" aria-label="Projects"></nav>
+  <div class="foot_end"><span>© 2026 Elin Varga</span><a href="#top">Back to top</a></div>
+</footer>
+
+<script src="lenis.min.js" blocking="render"></script>
+<script src="projects.js" blocking="render"></script>
+<script src="script.js" blocking="render"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project, Elin Varga</title>
+<meta name="description" content="A project by photographer Elin Varga.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try { document.documentElement.dataset.theme = localStorage.mode || "dark" } catch {}
+addEventListener("pagereveal", e => { e.viewTransition?.ready.catch(() => {}); e.viewTransition?.finished.catch(() => {}); });</script>
+<style>@view-transition { navigation: auto; }</style>
+<link rel="preload" href="fonts/miedinger-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="project">
+<header class="bar cols wings">
+  <a href="index.html#showcase">Elin Varga</a>
+  <nav class="bar_views" aria-label="Work">
+    <a href="index.html#showcase" data-view-link="showcase">Showcase</a>
+    <a href="index.html#index" data-view-link="index">Index</a>
+    <a href="index.html#slider" data-view-link="slider">Slider</a>
+  </nav>
+  <nav class="bar_more" aria-label="Site">
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button class="theme" type="button" aria-label="Switch between dark and light"><span class="theme_light">Light</span><span class="theme_dark">Dark</span></button>
+  </nav>
+</header>
+
+<main>
+  <section class="opening">
+    <h1 class="huge" data-field="name"></h1>
+    <dl class="cols facts">
+      <div><dt>Type</dt><dd data-field="type"></dd></div>
+      <div><dt>Place</dt><dd data-field="place"></dd></div>
+      <div><dt>Year</dt><dd data-field="year"></dd></div>
+      <div><dt>Project</dt><dd data-field="no"></dd></div>
+    </dl>
+    <img class="hero" alt="">
+  </section>
+
+  <section class="cols words">
+    <p class="large" data-field="text"></p>
+    <p data-field="story"></p>
+    <dl class="rows">
+      <div><dt>Format</dt><dd data-field="format"></dd></div>
+      <div><dt>Made for</dt><dd data-field="client"></dd></div>
+      <div><dt>Photos</dt><dd data-field="count"></dd></div>
+    </dl>
+  </section>
+
+  <!-- The home animation again: photos grow to full size one by one as you scroll -->
+  <section class="reel" aria-hidden="true">
+    <div class="reel_stage">
+      <div class="reel_photos"></div>
+      <ol class="reel_list"></ol>
+      <p class="reel_hint">Click to enlarge</p>
+    </div>
+  </section>
+
+  <section class="sheet" aria-label="All photos"></section>
+</main>
+
+<a class="next">
+  <span class="cols"><span>Next project</span></span>
+  <span class="huge" data-field="next"></span>
+  <img class="hero" alt="">
+</a>
+
+<dialog class="viewer" aria-label="Photo" tabindex="-1" autofocus>
+  <img alt="">
+  <div class="cols wings"><span class="viewer_no"></span><span class="viewer_steps"><button type="button" data-by="-1">Previous</button><button type="button" data-by="1">Next</button></span><button class="viewer_close" type="button">Close</button></div>
+</dialog>
+
+<footer class="foot">
+  <a class="large" href="mailto:hello@example.com">hello@example.com</a>
+  <div class="cols foot_cols">
+    <p>Lisbon, Malmö</p>
+    <ul><li><a href="index.html#showcase">Showcase</a></li><li><a href="index.html#index">Index</a></li><li><a href="index.html#slider">Slider</a></li></ul>
+    <ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <ul><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li><li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+  </div>
+  <nav class="foot_trail" aria-label="Projects"></nav>
+  <div class="foot_end"><span>© 2026 Elin Varga</span><a href="#top">Back to top</a></div>
+</footer>
+
+<script src="lenis.min.js" blocking="render"></script>
+<script src="projects.js" blocking="render"></script>
+<script src="script.js" blocking="render"></script>
+</body>
+</html>

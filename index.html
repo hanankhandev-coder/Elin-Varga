@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elin Varga, photographer</title>
+<meta name="description" content="Portraits, places and rooms, photographed by Elin Varga.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try { document.documentElement.dataset.theme = localStorage.mode || "dark"; if (!sessionStorage.spot) document.documentElement.classList.add("first", "loading") } catch {}
+addEventListener("pagereveal", e => { e.viewTransition?.ready.catch(() => {}); e.viewTransition?.finished.catch(() => {}); });</script>
+<style>@view-transition { navigation: auto; }</style>
+<link rel="preload" href="fonts/miedinger-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home" data-view="showcase">
+<header class="bar cols wings">
+  <a href="#showcase">Elin Varga</a>
+  <nav class="bar_views" aria-label="Work">
+    <a href="#showcase" data-view-link="showcase">Showcase</a>
+    <a href="#index" data-view-link="index">Index</a>
+    <a href="#slider" data-view-link="slider">Slider</a>
+  </nav>
+  <nav class="bar_more" aria-label="Site">
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button class="theme" type="button" aria-label="Switch between dark and light"><span class="theme_light">Light</span><span class="theme_dark">Dark</span></button>
+  </nav>
+</header>
+
+<p class="load" aria-hidden="true"></p>
+
+<main>
+  <h1 class="sr">Elin Varga, photographer</h1>
+
+  <section class="view ring" data-name="showcase" aria-label="Showcase">
+    <div class="ring_world" aria-hidden="true"></div>
+  </section>
+
+  <section class="view index" data-name="index" aria-label="Index" inert>
+    <div class="cols wings index_head" aria-hidden="true"><span>Project</span><span>Type</span><span>Place</span><span>Year</span></div>
+    <ol class="index_list"></ol>
+  </section>
+
+  <section class="view slider" data-name="slider" aria-label="Slider" inert>
+    <canvas class="slider_strip" aria-hidden="true"></canvas>
+    <ol class="slider_list"></ol>
+  </section>
+</main>
+
+<p class="intro">Elin Varga is a photographer working between Lisbon and Malmö. Portraits, places and rooms, mostly in daylight.</p>
+
+<footer class="now cols wings">
+  <p><span class="now_no"></span><a class="now_name" href="project.html"></a></p>
+  <p><span>Type</span><b class="now_type"></b></p>
+  <p><span>Place</span><b class="now_place"></b></p>
+  <a class="line now_view" href="project.html">View project</a>
+</footer>
+
+<script src="projects.js" blocking="render"></script>
+<script src="script.js" blocking="render"></script>
+</body>
+</html>
